@@ -1,0 +1,90 @@
+- title: "ABot-World-0: Infinite Interactive World Rollout on a Single Desktop GPU"
+  url: "https://arxiv.org/abs/2607.19191"
+  authors_short: "Fan Jiang, Zhaoxu Sun, Mengchao Wang, &hellip;, <strong>Fei Yu</strong>, &hellip;, Mu Xu, Ning Guo"
+  authors_full: "Fan Jiang, Zhaoxu Sun, Mengchao Wang, Ziyu Zhu, Chiyu Wang, Yunpeng Zhang, Wenlin Liu, Yun Wang, Xue Zheng, Rui Sun, Junfeng Ni, Hongyu Pan, Zhongxu Sun, <strong>Fei Yu</strong>, Zengye Ge, Mengmeng Du, Nianfei Fan, Mingchao Sun, Yu Liu, Yongchang Zhang, Yanqing Zhu, Jiahang Wang, Ning Ying, Yuze Xuan, Di Yang, Zhicheng Liu, Zhe Gao, Tingbing Xu, Jiacheng Sui, Wenjin Yang, Junnan Lai, Shufeng Liu, Yuan Liu, Zheng Zhou, Yingliang Peng, Dawei Cao, Kaifeng Sheng, Yuxiang Cai, Fei Lu, Mu Xu, Ning Guo"
+  author_count: 41
+  venue: "Technical Report"
+  is_report: true
+  media: "/assets/teasers/2026-abot-world-0.jpg"
+  media_type: "image"
+  fit: "cover"
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2607.19191"
+    - label: "Project Page"
+      url: "https://amap-cvlab.github.io/ABot-World/"
+    - label: "Code"
+      url: "https://github.com/amap-cvlab/ABot-World"
+
+- title: "ABot-3DWorld 0: A Universal World Model to Explore Any 3D Space"
+  url: "https://arxiv.org/abs/2607.11673"
+  authors_short: "Mingchao Sun, Luyang Tang, Yu Liu, &hellip;, <strong>Fei Yu</strong>, &hellip;, Mu Xu, Hongyu Pan"
+  authors_full: "Mingchao Sun, Luyang Tang, Yu Liu, Xu Yan, Zhan Li, Yunwei Zhang, <strong>Fei Yu</strong>, Zengye Ge, Yumin Liu, Jiacheng Zhang, Yongchang Zhang, Jiawei Zhang, Zhicheng Liu, Zhongxu Sun, Tianjian Ouyang, Wenzheng Chen, Shixing Yang, Nianfei Fan, Guodong Sun, Huan Li, Zheng Zhou, Yongze Li, Yingliang Peng, Mengmeng Du, Yuan Liu, Haozhe Shi, Chunnuo Gong, Chengzhen Yu, Chunxue Jia, Yang Liu, Shiying Zeng, Junnan Lai, Hang Zhang, Ning Guo, Baoquan Chen, Mu Xu, Hongyu Pan"
+  author_count: 37
+  venue: "Technical Report"
+  is_report: true
+  media: "/assets/teasers/2026-abot-3dworld-0.jpg"
+  media_type: "image"
+  fit: "cover"
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2607.11673"
+    - label: "Project Page"
+      url: "https://abot-world.amap.com/plaza"
+
+- title: "ABot-Earth 0.5: Generative 3D Earth Model"
+  url: "https://arxiv.org/abs/2606.09967"
+  authors_short: "Ming Qian, Tianjian Ouyang, Mingchao Sun, &hellip;, <strong>Fei Yu</strong>, &hellip;, Mu Xu, Hang Zhang"
+  authors_full: "Ming Qian, Tianjian Ouyang, Mingchao Sun, Zijian Wang, Jincheng Xiong, Jiarong Han, Yongchang Zhang, Jiawei Zhang, Xu Wang, Yu Liu, Luyang Tang, <strong>Fei Yu</strong>, Zengye Ge, Mengmeng Du, Yuan Liu, Nianfei Fan, Song Wang, Yingliang Peng, Chunxue Jia, Yang Liu, Shiying Zeng, Haozhe Shi, Junnan Lai, Hongyu Pan, Zheng Wu, Ning Guo, Mu Xu, Hang Zhang"
+  author_count: 28
+  venue: "Technical Report"
+  is_report: true
+  media: "/assets/teasers/2026-abot-earth-0.5.jpg"
+  media_type: "image"
+  fit: "contain"
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2606.09967"
+    - label: "Project Page"
+      url: "https://abot-earth.amap.com/"
+    - label: "Code"
+      url: "https://github.com/amap-cvlab/ABot-Earth-0.5"
+
+- title: "From Orbit to Ground: Generative City Photogrammetry from Extreme Off-Nadir Satellite Images"
+  url: "https://pku-vcl-geometry.github.io/Orbit2Ground/"
+  authors: "<strong>Fei Yu</strong><sup>*</sup>, Yu Liu<sup>*</sup>, Luyang Tang, Mingchao Sun, Zengye Ge, Rui Bu, Yuchao Jin, Haisen Zhao, He Sun, Yangyan Li, Mu Xu, Wenzheng Chen, Baoquan Chen"
+  venue: "CVPR 2026 Findings"
+  media: "/assets/teasers/2025-orbit.mp4"
+  media_type: "video"
+  fit: "cover"
+  links:
+    - label: "PDF"
+      url: "https://arxiv.org/pdf/2512.07527"
+    - label: "Project Page"
+      url: "https://pku-vcl-geometry.github.io/Orbit2Ground/"
+
+- title: "Recovering 3D Shapes from Ultra-Fast Motion-Blurred Images"
+  url: "https://maxmilite.github.io/rec-from-ultrafast-blur/"
+  authors: "<strong>Fei Yu</strong>, Shudan Guo, Shiqing Xin, Beibei Wang, Haisen Zhao, Wenzheng Chen"
+  venue: "3DV 2026"
+  media: "/assets/teasers/2025-invblur.png"
+  media_type: "image"
+  fit: "contain"
+  links:
+    - label: "PDF"
+      url: "https://maxmilite.github.io/rec-from-ultrafast-blur/static/paper.pdf"
+    - label: "Code (Coming Soon)"
+      url: "https://github.com/Maxmilite/rec-from-ultrafast-blur/"
+    - label: "Project Page"
+      url: "https://maxmilite.github.io/rec-from-ultrafast-blur/"
+
+- title: "WireSculptor: Interactive Guided Bending Workflow for Novice-Friendly Wire Sculpture Fabrication"
+  url: "https://haisenzhao.github.io/paper/WireSculptor_ICXR2025.pdf"
+  authors: "Runze Xue, <strong>Fei Yu</strong>, Baohang Zhou, Jialu Wang, Fan Zhong, Qiong Zeng, Haisen Zhao"
+  venue: "ICXR 2025"
+  media: "/assets/teasers/2025-wiresculptor.png"
+  media_type: "image"
+  fit: "contain"
+  links:
+    - label: "PDF"
+      url: "https://haisenzhao.github.io/paper/WireSculptor_ICXR2025.pdf"

@@ -1,0 +1,33 @@
+<article class="pub-item">
+    <div class="pub-media fit-{{ include.pub.fit | default: 'cover' }}">
+        {% if include.pub.media_type == "video" %}
+        <video autoplay muted loop playsinline preload="metadata">
+            <source src="{{ include.pub.media | relative_url }}" type="video/mp4">
+        </video>
+        {% else %}
+        <img src="{{ include.pub.media | relative_url }}" alt="{{ include.pub.title | escape }} teaser" loading="lazy">
+        {% endif %}
+    </div>
+    <div class="pub-info">
+        <h3 class="pub-title">
+            <a href="{{ include.pub.url }}" target="_blank" rel="noopener noreferrer">{{ include.pub.title }}</a>
+        </h3>
+        <div class="pub-authors">
+            {% if include.pub.authors_short %}
+            <span class="authors-short">{{ include.pub.authors_short }}</span>
+            <span class="authors-full">{{ include.pub.authors_full }}</span>
+            <button type="button" class="authors-toggle" aria-expanded="false" data-more-label="All {{ include.pub.author_count }} authors">All {{ include.pub.author_count }} authors</button>
+            {% else %}
+            {{ include.pub.authors }}
+            {% endif %}
+        </div>
+        <div class="pub-footer">
+            <span class="venue-badge{% if include.pub.is_report %} venue-badge--report{% endif %}">{{ include.pub.venue }}</span>
+            <div class="pub-links">
+                {% for link in include.pub.links %}
+                <a href="{{ link.url }}" class="link-pill" target="_blank" rel="noopener noreferrer">{{ link.label }}</a>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</article>

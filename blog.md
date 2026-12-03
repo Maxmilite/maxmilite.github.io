@@ -2,62 +2,24 @@
 layout: default
 title: Blog
 permalink: /blog/
+sitemap: false
 ---
 
-<div class="container">
+<header class="page-header">
     <h1 class="page-title">Blog</h1>
-    <p class="subtitle">> Thoughts, tutorials, and updates.</p>
+    <p class="page-subtitle">Notes and updates.</p>
+</header>
 
-    <div class="blog-list">
-        {% for post in site.posts %}
-        <article class="blog-post-item">
-            <span class="post-date">{{ post.date | date: "%Y-%m-%d" }}</span>
-            <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
-            <div class="post-excerpt">
-                {{ post.excerpt }}
-            </div>
-            <a href="{{ post.url | relative_url }}" class="read-more">Read More_</a>
-        </article>
-        {% endfor %}
-    </div>
+<div class="pub-list">
+    {% for post in site.posts %}
+    <article class="news-item" style="grid-template-columns: 110px 1fr; padding: 0.9rem 0;">
+        <span class="news-date">{{ post.date | date: "%Y-%m-%d" }}</span>
+        <div>
+            <h2 style="font-size: 1.08rem; margin-bottom: 0.35rem;">
+                <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+            </h2>
+            <div style="font-size: 0.92rem; color: var(--text-muted);">{{ post.excerpt }}</div>
+        </div>
+    </article>
+    {% endfor %}
 </div>
-
-<style>
-    .blog-post-item {
-        margin-bottom: 3rem;
-        padding-bottom: 2rem;
-        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
-    }
-    
-    .post-date {
-        font-family: var(--font-mono);
-        color: var(--accent-color);
-        font-size: 0.8rem;
-        display: block;
-        margin-bottom: 0.5rem;
-    }
-    
-    .blog-post-item h2 {
-        margin-top: 0;
-        font-size: 1.5rem;
-    }
-    
-    .blog-post-item h2 a {
-        color: #fff;
-    }
-    
-    .blog-post-item h2 a:hover {
-        color: var(--accent-color);
-        text-decoration: none;
-    }
-    
-    .post-excerpt {
-        color: #ccc;
-        margin-bottom: 1rem;
-    }
-    
-    .read-more {
-        font-family: var(--font-mono);
-        font-size: 0.9rem;
-    }
-</style>

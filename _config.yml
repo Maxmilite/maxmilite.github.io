@@ -1,12 +1,12 @@
-title: Fei Yu | Maxmilite
+title: Fei Yu
 email: yufe008@live.com
-description: >- # this means to ignore newlines until "baseurl:"
-  Personal academic and developer homepage of Fei Yu (Maxmilite).
-  Researching Computer Graphics and 3D Vision.
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://maxmilite.github.io" # the base hostname & protocol for your site, e.g. http://example.com
-twitter_username: 
+description: >-
+  Personal academic homepage of Fei Yu (Maxmilite).
+  First-year master's student researching Computer Graphics, 3D Vision, and 3D representations for deep learning.
+baseurl: ""
+url: "https://maxmilite.github.io"
 github_username: maxmilite
+google_scholar_url: "https://scholar.google.com/citations?user=JYcLGF4AAAAJ"
 
 # Build settings
 theme: minima
